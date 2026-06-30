@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benard M. | Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header and Navigation -->
+   <header class="header">
+    <div class="container">
+      <a href="#home" class="logo">Benard</a>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+   </header>
+
+  <main>
+    <!-- hero section -->
+    <section class="hero" id="home">
+      <div class="hero-greeting">
+        <p class="hero-name">Benard M. M</p>
+        <p class="hero-tagline">A web developer based in Nairobi building clean and funtional websites. Currently taking full-stack at Mctaba Academy.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class=" btn btn-primary">View my work.</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+     <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="image placeholder">Photo</div>
+        </div>
+        <div class="about-text">
+          <p>I am self-taught web developer from Nairobi Kenya. I got into tect becauseI wanted to build tools that solve everyday problems --- the kind of problems I see around in my community.</p>
+          <p>Before I started coding, I worked in customer service. That experience taught me something valuable: the best technology is the kind that makes people's lives easier without making them think too hard about how it works.</p>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto quisquam neque ducimus nihil nam veritatis facere velit inventore praesentium eum molestias voluptate, hic aut, blanditiis beatae. Dolor nihil maiores eos!</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum, vero sunt? Quaerat nostrum architecto at repellat necessitatibus ea, totam quod accusamus ab. Quasi enim cumque dolor vero dolorum modi consequatur!</p>
+        </div>
+      </div>
+     </section>
+
+     <!-- Skills section -->
+     <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+        <div class="skills-grid">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">Javascript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Github</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+     </section>
+
+     <!-- projects section -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Things I have built</p>
+          <div class="projects-grid">
+
+            <!-- project 1 -->
+            <div class="project-card">
+              <div class="project-image">
+                <div class="image-placeholder">Project Screenshot</div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Nairobi Weather Dashboard</h3>
+                <p class="project-description">A weather application that shows real-time weather data for cities across Kenya. Built with HTML, CSS and Javascript usinf the OpenWeatherMap API</p>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live demo</a>
+                  <a href="#" class="btn btn-small btn-outline">Source Code</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- project 2 -->
+            <div class="project-card">
+              <div class="project-image">
+                <div class="image-placeholder">Project Screenshot</div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Jua Kali Market Place</h3>
+                <p class="project-description">A simple marketplace prototype for local artisans to list their products online. Features search, filtering, and responsive product cards.</p>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live demo</a>
+                  <a href="#" class="btn btn-small btn-outline">Source Code</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- project 3 -->
+            <div class="project-card">
+              <div class="project-image">
+                <div class="image-placeholder">Project Screenshot</div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Personal Portfolio</h3>
+                <p class="project-description">The website you are looking at right now. Built from scratch with HTML and CSS as part of the Mctaba Academy full-stack engineering course.</p>
+                <div class="project-links">
+                  <a href="#" class="btn btn-small">Live demo</a>
+                  <a href="#" class="btn btn-small btn-outline">Source Code</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="Contact">
+        <div class="container">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Have a project idea or just want to say hello? I would love to hear from you.</p>
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Your Name:</label>
+              <input type="text" id="name" name="name" placeholder="e.g.: John Kamau" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your email:</label>
+              <input type="email" id="email" name="email" placeholder="e.g.: johnkamau123@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message:</label>
+              <textarea name="message" id="message" rows="6" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-text">
+          <p>&copy: 2026 Benard. Allrights reserved.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/bennah995" class="footer-link" target="_blank">Github</a>
+          <a href="https://linkedin.com" class="footer-link" target="_blank">Linkedin</a>
+          <a href="https://twitter.com" class="footer-link" target="_blank">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
